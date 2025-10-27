@@ -1,0 +1,32 @@
+[project]
+name = "p1-readout"
+version = "0.0.1"
+authors = [
+  { name="Arne Van Den Kerchove", email="dev@vandenkerchove.com" },
+]
+description = "P1 port readout and REST-API to expose values from the Belgian Fluvius digital electricity and gas meter."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+dependencies = [	
+  "pyserial",
+  "pandas",
+  "crcmod",
+  "flask", 
+  "requests",
+  "pypdf",
+]
+
+[project.urls]
+Homepage = "https://github.com/arnevdk/p1-readout"
+Issues = "https://github.com/pypa/p1-readout/issues"
+
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
