@@ -1,7 +1,7 @@
 # Digital utility meter P1 Readout for Fluvius
 
 
-Parts of this project is based on scripts authored by Jens Depuydt (https://github.com/jensdepuydt)
+Parts of this project are based on scripts authored by Jens Depuydt (https://github.com/jensdepuydt)
 
 ## Supported measurements
 
